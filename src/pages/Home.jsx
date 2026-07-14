@@ -12,25 +12,29 @@ const Home = () => {
           <div className="flex justify-between h-16 items-center">
             
             {/* Logo */}
-            <div className="flex items-center gap-2.5">
-              <div className="w-9 h-9 rounded-lg bg-indigo-600 flex items-center justify-center text-white">
-                <ShieldCheck className="w-5 h-5" />
+            <div className="flex items-center gap-2 sm:gap-2.5">
+              <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-lg bg-indigo-600 flex items-center justify-center text-white">
+                <ShieldCheck className="w-4 h-4 sm:w-5 sm:h-5" />
               </div>
-              <div>
-                <span className="font-display font-bold text-lg text-slate-900 tracking-tight leading-none block">MyDomainGuard</span>
-                <span className="text-[10px] uppercase font-bold tracking-wider text-indigo-600 leading-none">Smart Management</span>
+              <div className="flex flex-col justify-center">
+                <span className="font-display font-bold text-base sm:text-lg text-slate-900 tracking-tight leading-none block">MyDomainGuard</span>
+                {/* 👇 ෆෝන් එකේදී 'Smart Management' හැංගෙනවා */}
+                <span className="text-[10px] uppercase font-bold tracking-wider text-indigo-600 leading-none hidden sm:block mt-0.5">Smart Management</span>
               </div>
             </div>
 
             {/* Auth & Navigation Buttons */}
-            <div className="flex items-center gap-4">
+            {/* 👇 ෆෝන් එකේදී gap එක අඩු වෙනවා */}
+            <div className="flex items-center gap-3 sm:gap-4">
               <Link to="/pricing" className="text-sm font-semibold text-slate-600 hover:text-indigo-600 transition-colors hidden sm:block">
                 Pricing
               </Link>
+              {/* 👇 ෆෝන් එකේදී අකුරු පොඩි වෙනවා */}
               <Link to="/login" className="text-sm font-semibold text-slate-600 hover:text-slate-900 transition-colors">
                 Sign In
               </Link>
-              <Link to="/register" className="inline-flex items-center justify-center px-4 py-2 text-sm font-bold text-white bg-indigo-600 rounded-xl hover:bg-indigo-700 hover:shadow-sm active:translate-y-[0.5px] transition-all">
+              {/* 👇 ෆෝන් එකේදී බොත්තම පොඩි වෙනවා */}
+              <Link to="/register" className="inline-flex items-center justify-center px-3 py-1.5 sm:px-4 sm:py-2 text-xs sm:text-sm font-bold text-white bg-indigo-600 rounded-xl hover:bg-indigo-700 hover:shadow-sm active:translate-y-[0.5px] transition-all">
                 Get Started Free
               </Link>
             </div>
